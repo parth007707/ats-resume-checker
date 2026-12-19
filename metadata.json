@@ -1,0 +1,7 @@
+{
+  "name": "ATS Resume Checker",
+  "description": "Check your resume's ATS score, keyword match against job descriptions, section structure, impact metrics, and parsing readability.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
